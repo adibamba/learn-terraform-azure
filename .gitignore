@@ -1,0 +1,13 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+crash.log
+*.backup
+*.log
+
+# Sensitive
+*.pem
+*.key
+*.env
